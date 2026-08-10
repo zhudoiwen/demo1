@@ -60,12 +60,12 @@ GitHub 限制提醒：
 
 ## Vercel 部署
 
-1. 将本目录推到 GitHub（只推 `digital-exhibition/`）
-2. Vercel Import 该仓库
+1. Import 仓库 `zhudoiwen/demo1`
+2. **Root Directory** 设为 `digital-exhibition`（必填，仓库根没有 package.json）
 3. Framework：Next.js（默认）
 4. Build：`npm run build` / Output：默认
 
-`public/models/*` 会作为静态资源发布，已在 `next.config.mjs` 设置长缓存。
+`public/models/*` 与 `public/draco/*`（本地 Draco 解码器，不依赖 gstatic）会作为静态资源发布。
 
 ## 技术栈
 

@@ -12,6 +12,7 @@ import { Suspense, useState } from "react";
 import { CameraController } from "@/components/CameraController";
 import { ExhibitionHall } from "@/components/ExhibitionHall";
 import { Lighting } from "@/components/Lighting";
+import "@/lib/draco";
 import { useSceneStore } from "@/store/sceneStore";
 
 function SceneContent() {

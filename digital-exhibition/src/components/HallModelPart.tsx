@@ -6,6 +6,7 @@ import { useEffect, useMemo } from "react";
 import * as THREE from "three";
 import { EXHIBITS, resolveExhibit } from "@/data/exhibits";
 import { invalidateColliderCache } from "@/lib/cameraCollision";
+import { DRACO_DECODER_PATH } from "@/lib/draco";
 import { useSceneStore } from "@/store/sceneStore";
 
 function shouldSkipCollision(name: string) {
@@ -36,7 +37,7 @@ export function HallModelPart({
   url: string;
   castShadow?: boolean;
 }) {
-  const { scene } = useGLTF(url);
+  const { scene } = useGLTF(url, DRACO_DECODER_PATH);
   const highlightedId = useSceneStore((s) => s.highlightedId);
   const selectExhibit = useSceneStore((s) => s.selectExhibit);
 

@@ -3,6 +3,7 @@
 import { useGLTF } from "@react-three/drei";
 import { Suspense, useEffect, useState } from "react";
 import { HallModelPart } from "@/components/HallModelPart";
+import { DRACO_DECODER_PATH } from "@/lib/draco";
 import { HALL_MODULES } from "@/lib/modelModules";
 
 function DelayedModule({
@@ -19,7 +20,7 @@ function DelayedModule({
   useEffect(() => {
     if (delayMs <= 0) return;
     const preloadTimer = window.setTimeout(() => {
-      void useGLTF.preload(url);
+      void useGLTF.preload(url, DRACO_DECODER_PATH);
     }, Math.max(0, delayMs - 40));
     const mountTimer = window.setTimeout(() => setReady(true), delayMs);
     return () => {
@@ -53,4 +54,4 @@ export function ExhibitionHall() {
 }
 
 // Critical path: warm shell immediately
-useGLTF.preload(HALL_MODULES[0].url);
+useGLTF.preload(HALL_MODULES[0].url, DRACO_DECODER_PATH);
