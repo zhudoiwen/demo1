@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-08-10T10:06:02.687Z",
+  "source": "exhibition.glb",
+  "modules": {
+    "hall-shell.glb": {
+      "nodes": 5,
+      "bytes": 737920,
+      "kb": 721,
+      "names": [
+        "Arch_Floor",
+        "Arch_Ceiling",
+        "Wainscot_Back",
+        "Cove_Back",
+        "Entrance_Glass"
+      ]
+    },
+    "hall-furniture.glb": {
+      "nodes": 5,
+      "bytes": 798844,
+      "kb": 780,
+      "names": [
+        "Sofa_01",
+        "GreenChair_01",
+        "Shelf_01",
+        "Ottoman_02",
+        "CoffeeTable_01"
+      ]
+    },
+    "hall-decor.glb": {
+      "nodes": 5,
+      "bytes": 998020,
+      "kb": 975,
+      "names": [
+        "PottedPlant_02",
+        "potted_plant_01_leaves",
+        "potted_plant_01_pot",
+        "",
+        "potted_plant_02_leaves"
+      ]
+    },
+    "hall-exhibits.glb": {
+      "nodes": 7,
+      "bytes": 1421168,
+      "kb": 1388,
+      "names": [
+        "ArtPanel_1",
+        "Exhibit_02",
+        "hanging_picture_frame_02",
+        "FancyFrame_02",
+        "Squared Ionic Classical Pedestal.001",
+        "Retopo_3DModel",
+        "FancyFrame_02_canvas"
+      ]
+    },
+    "exhibition.glb": {
+      "nodes": 22,
+      "bytes": 5373992,
+      "kb": 5248,
+      "note": "monolith fallback; prefer split modules"
+    }
+  }
+}

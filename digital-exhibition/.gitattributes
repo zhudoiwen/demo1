@@ -1,0 +1,7 @@
+# Optional: enable Git LFS for large binaries if files grow > 50MB.
+# For current optimized modules (<2MB each), Git LFS is NOT required.
+#
+# If you later add high-res source assets, uncomment:
+# *.glb filter=lfs diff=lfs merge=lfs -text
+# *.blend filter=lfs diff=lfs merge=lfs -text
+# *.hdr filter=lfs diff=lfs merge=lfs -text
