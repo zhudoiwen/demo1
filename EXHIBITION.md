@@ -60,8 +60,10 @@ GitHub 限制提醒：
 
 ## Vercel 部署
 
+Next.js 应用已在**仓库根目录**。
+
 1. Import 仓库 `zhudoiwen/demo1`
-2. **Root Directory** 设为 `digital-exhibition`（必填，仓库根没有 package.json）
+2. **Root Directory** 留空 / 设为 `.`（不要再填 `digital-exhibition`）
 3. Framework：Next.js（默认）
 4. Build：`npm run build` / Output：默认
 
